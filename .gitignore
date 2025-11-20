@@ -1,0 +1,32 @@
+# Node
+node_modules/
+dist/
+.build/
+.npm/
+*.log
+
+# Env files
+.env
+.env.local
+.env.*.local
+
+# Frontend
+frontend/node_modules/
+frontend/dist/
+
+# Backend
+backend/node_modules/
+backend/dist/
+
+# Python
+__pycache__/
+*.pyc
+simulator/__pycache__/
+simulator/.venv/
+simulator/venv/
+
+# OS / Editor
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
